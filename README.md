@@ -50,7 +50,7 @@ All notebooks run top to bottom on the **free tier of Google Colab** (or Kaggle)
 1. Open a notebook in Colab: **File → Upload notebook**, or use the "Open in Colab" badge at the top of each notebook on GitHub.
 2. Select the runtime: **Runtime → Change runtime type**. Use **T4 GPU** for notebooks 01 and 02, **CPU** for 03, 04 and 05.
 3. Each notebook mounts Google Drive and writes its results to `MyDrive/double-descent/` (`results/`, `checkpoints/`, `figures/`). The folders are created automatically if they do not exist.
-4. Run **Runtime → Run all**. Notebooks 01, 02 and 04 start with `PILOT = True` (small, fast check). Set `PILOT = False` in the first code cell for the full experiment.
+4. Run **Runtime → Run all**. Notebooks 01, 02 and 04 are saved with `PILOT = False` (the full experiment). Set `PILOT = True` in the first code cell for a small, fast check.
 5. Run notebook 05 last. It reads the CSVs from `double-descent/results/` (`MODE = "drive"`), or lets you upload them by hand (`MODE = "upload"`).
 
 **Interrupted sessions.** Every finished model is appended to the result CSV immediately (notebook 02 also saves the network weights). Re-running all cells skips finished models and continues where the run stopped.
